@@ -1,3 +1,4 @@
+> **宸插苟鍏?[devkit](https://github.com/JAKE1266/devkit)锛岃浣跨敤 `devkit audit`** 鈥?鏈粨搴撲繚鐣欎负鍘嗗彶鍙傝€冦€俙n
 # repo-audit
 
 > 零依赖的发布前仓库体检 —— 在 `git push` 之前，把「README/LICENSE 缺失、密钥被跟踪、构建产物入库、package.json 路径写错、JSON 损坏、明文密钥」一次性查完。
